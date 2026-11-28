@@ -1,8 +1,8 @@
 #+author: conao3
 
-#+html: <p align="center"><img src="docs/assets/banner.png" alt="coplot.m: coplot is brilliant plot tool in matlab" width="880"></p>
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="coplot.m: A MATLAB tool that plots data files" width="880"></p>
 
-#+html: <p align="center"><strong>coplot is brilliant plot tool in matlab</strong></p>
+#+html: <p align="center"><strong>A MATLAB tool that plots data files</strong></p>
 
 #+html: <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/coplot.m" alt="License"></a> <a href="https://github.com/conao3/coplot.m/stargazers"><img src="https://img.shields.io/github/stars/conao3/coplot.m?style=flat" alt="GitHub stars"></a></p>
 
