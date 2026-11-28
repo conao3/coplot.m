@@ -1,11 +1,14 @@
-#+title: coplot.m
 #+author: conao3
 
-[[https://github.com/conao3/coplot.m][https://raw.githubusercontent.com/conao3/files/master/blob/headers/png/coplot.m.png]]
-[[https://github.com/conao3/coplot.m/blob/master/LICENSE][https://img.shields.io/github/license/conao3/coplot.m.svg?style=flat-square]]
-[[https://github.com/conao3/coplot.m/releases][https://img.shields.io/github/tag/conao3/coplot.m.svg?style=flat-square]]
-[[https://twitter.com/conao_3][https://img.shields.io/badge/twitter-@conao__3-blue.svg?logo=twitter&style=flat-square]]
-[[https://conao3-support.slack.com/join/shared_invite/zt-3290aeedu-Zo1rS9pkOYgT7_77IojaQw][https://img.shields.io/badge/chat-on_slack-blue.svg?logo=slack&style=flat-square]]
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="coplot.m: coplot is brilliant plot tool in matlab" width="880"></p>
+
+#+html: <p align="center"><strong>coplot is brilliant plot tool in matlab</strong></p>
+
+#+html: <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/coplot.m" alt="License"></a> <a href="https://github.com/conao3/coplot.m/stargazers"><img src="https://img.shields.io/github/stars/conao3/coplot.m?style=flat" alt="GitHub stars"></a></p>
+
+#+html: <p align="center"><a href="#overview">Overview</a> | <a href="#installation">Installation</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
+
+#+html: <h1>coplot.m</h1>
 
 * Overview
 
@@ -56,3 +59,5 @@ See the [[https://github.com/conao3/coplot.m/blob/master/LICENSE][LICENSE]] file
 * Author
 
 Naoya Yamashita ([[https://github.com/conao3][conao3]])
+
+Twitter: [[https://twitter.com/conao_3][@conao_3]]
